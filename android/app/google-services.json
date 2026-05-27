@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "661396165383",
+    "project_id": "fashion-store-app-ebb61",
+    "storage_bucket": "fashion-store-app-ebb61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661396165383:android:741b60d6c94e169cb86ba2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp6ZgLSMx8fS1qft4mbPbP9cyvB-dpE-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661396165383:android:0352f7367e9766d8b86ba2",
+        "android_client_info": {
+          "package_name": "com.example.royal_mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp6ZgLSMx8fS1qft4mbPbP9cyvB-dpE-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661396165383:android:a0c019acaee7d43bb86ba2",
+        "android_client_info": {
+          "package_name": "com.royalmart.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp6ZgLSMx8fS1qft4mbPbP9cyvB-dpE-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
